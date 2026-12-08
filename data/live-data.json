@@ -1,6 +1,6 @@
 {
-  "scrapedAt": "2026-12-07T09:30:53.042Z",
-  "finishedAt": "2026-12-07T09:33:04.197Z",
+  "scrapedAt": "2026-12-08T11:41:34.052Z",
+  "finishedAt": "2026-12-08T11:43:37.666Z",
   "sourceCount": 44,
   "successCount": 30,
   "failCount": 14,
@@ -22,7 +22,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:30:53.786Z",
+      "fetchedAt": "2026-12-08T11:41:34.639Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -49,7 +49,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:30:55.077Z",
+      "fetchedAt": "2026-12-08T11:41:35.647Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -78,7 +78,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:30:56.381Z",
+      "fetchedAt": "2026-12-08T11:41:36.796Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -105,7 +105,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:30:58.091Z",
+      "fetchedAt": "2026-12-08T11:41:38.137Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -132,7 +132,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:30:59.252Z",
+      "fetchedAt": "2026-12-08T11:41:39.266Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -159,7 +159,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:31:00.721Z",
+      "fetchedAt": "2026-12-08T11:41:40.459Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -188,7 +188,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:31:02.263Z",
+      "fetchedAt": "2026-12-08T11:41:41.909Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -276,7 +276,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:31:43.547Z",
+      "fetchedAt": "2026-12-08T11:42:22.648Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -300,7 +300,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:31:44.988Z",
+      "fetchedAt": "2026-12-08T11:42:24.513Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -357,7 +357,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:31:50.089Z",
+      "fetchedAt": "2026-12-08T11:42:29.259Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -414,7 +414,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:31:53.850Z",
+      "fetchedAt": "2026-12-08T11:42:32.739Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -439,7 +439,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:31:55.083Z",
+      "fetchedAt": "2026-12-08T11:42:33.911Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -464,7 +464,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:31:56.720Z",
+      "fetchedAt": "2026-12-08T11:42:35.481Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -489,7 +489,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:31:59.417Z",
+      "fetchedAt": "2026-12-08T11:42:38.261Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -514,7 +514,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:02.119Z",
+      "fetchedAt": "2026-12-08T11:42:41.118Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -539,7 +539,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:04.139Z",
+      "fetchedAt": "2026-12-08T11:42:43.047Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -581,7 +581,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:07.232Z",
+      "fetchedAt": "2026-12-08T11:42:45.376Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -621,7 +621,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:21.298Z",
+      "fetchedAt": "2026-12-08T11:42:59.464Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -645,7 +645,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:23.547Z",
+      "fetchedAt": "2026-12-08T11:43:01.577Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -659,7 +659,7 @@
         ]
       },
       "error": null,
-      "textLength": 8831
+      "textLength": 8566
     },
     {
       "id": "portal_de",
@@ -671,7 +671,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:25.487Z",
+      "fetchedAt": "2026-12-08T11:43:03.400Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -744,7 +744,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:33.952Z",
+      "fetchedAt": "2026-12-08T11:43:11.821Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -768,7 +768,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:35.085Z",
+      "fetchedAt": "2026-12-08T11:43:12.923Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -792,7 +792,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:44.585Z",
+      "fetchedAt": "2026-12-08T11:43:17.680Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -804,7 +804,7 @@
         "snippets": []
       },
       "error": null,
-      "textLength": 12264
+      "textLength": 12310
     },
     {
       "id": "portal_tr",
@@ -816,7 +816,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:46.892Z",
+      "fetchedAt": "2026-12-08T11:43:19.801Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -856,7 +856,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:50.819Z",
+      "fetchedAt": "2026-12-08T11:43:23.715Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -880,7 +880,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:53.558Z",
+      "fetchedAt": "2026-12-08T11:43:26.429Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -892,7 +892,7 @@
         "snippets": []
       },
       "error": null,
-      "textLength": 19703
+      "textLength": 19795
     },
     {
       "id": "portal_za",
@@ -904,7 +904,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:56.732Z",
+      "fetchedAt": "2026-12-08T11:43:30.073Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -930,7 +930,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:32:59.298Z",
+      "fetchedAt": "2026-12-08T11:43:32.693Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -957,7 +957,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:33:01.527Z",
+      "fetchedAt": "2026-12-08T11:43:35.481Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -984,7 +984,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-07T09:33:03.141Z",
+      "fetchedAt": "2026-12-08T11:43:36.604Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
