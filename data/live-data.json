@@ -1,9 +1,9 @@
 {
-  "scrapedAt": "2026-12-19T05:56:57.471Z",
-  "finishedAt": "2026-12-19T05:59:09.858Z",
+  "scrapedAt": "2026-12-20T05:56:24.953Z",
+  "finishedAt": "2026-12-20T06:00:50.608Z",
   "sourceCount": 44,
-  "successCount": 30,
-  "failCount": 14,
+  "successCount": 22,
+  "failCount": 22,
   "puppeteerUsed": false,
   "flags": {
     "uk_income_29000_seen": false,
@@ -22,7 +22,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:56:58.412Z",
+      "fetchedAt": "2026-12-20T05:56:26.194Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -49,7 +49,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:57:00.857Z",
+      "fetchedAt": "2026-12-20T05:56:27.399Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -78,7 +78,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:57:03.303Z",
+      "fetchedAt": "2026-12-20T05:56:28.728Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -105,7 +105,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:57:05.110Z",
+      "fetchedAt": "2026-12-20T05:56:29.920Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -132,7 +132,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:57:07.073Z",
+      "fetchedAt": "2026-12-20T05:56:31.104Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -159,7 +159,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:57:09.228Z",
+      "fetchedAt": "2026-12-20T05:56:32.339Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -188,7 +188,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:57:10.790Z",
+      "fetchedAt": "2026-12-20T05:56:33.861Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -274,21 +274,13 @@
       "tags": [
         "visit"
       ],
-      "ok": true,
-      "method": "http",
-      "fetchedAt": "2026-12-19T05:57:51.160Z",
-      "status": 200,
-      "signals": {
-        "mentions_29000": false,
-        "mentions_income_threshold": false,
-        "mentions_tb": false,
-        "mentions_biometric": false,
-        "mentions_ihs": false,
-        "fee_candidates": [],
-        "snippets": []
-      },
-      "error": null,
-      "textLength": 1599
+      "ok": false,
+      "method": null,
+      "fetchedAt": null,
+      "status": 403,
+      "signals": null,
+      "error": "HTTP 403",
+      "textLength": 0
     },
     {
       "id": "australia_student",
@@ -298,21 +290,13 @@
       "tags": [
         "student"
       ],
-      "ok": true,
-      "method": "http",
-      "fetchedAt": "2026-12-19T05:57:53.466Z",
-      "status": 200,
-      "signals": {
-        "mentions_29000": false,
-        "mentions_income_threshold": false,
-        "mentions_tb": false,
-        "mentions_biometric": false,
-        "mentions_ihs": false,
-        "fee_candidates": [],
-        "snippets": []
-      },
-      "error": null,
-      "textLength": 3770
+      "ok": false,
+      "method": null,
+      "fetchedAt": null,
+      "status": 403,
+      "signals": null,
+      "error": "HTTP 403",
+      "textLength": 0
     },
     {
       "id": "usa_visitor",
@@ -355,21 +339,13 @@
         "vac",
         "biometric"
       ],
-      "ok": true,
-      "method": "http",
-      "fetchedAt": "2026-12-19T05:57:58.344Z",
-      "status": 200,
-      "signals": {
-        "mentions_29000": false,
-        "mentions_income_threshold": false,
-        "mentions_tb": false,
-        "mentions_biometric": false,
-        "mentions_ihs": false,
-        "fee_candidates": [],
-        "snippets": []
-      },
-      "error": null,
-      "textLength": 34
+      "ok": false,
+      "method": null,
+      "fetchedAt": null,
+      "status": 403,
+      "signals": null,
+      "error": "HTTP 403",
+      "textLength": 0
     },
     {
       "id": "forum_reddit_ukvisa",
@@ -414,7 +390,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:58:02.248Z",
+      "fetchedAt": "2026-12-20T05:57:21.626Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -439,7 +415,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:58:03.410Z",
+      "fetchedAt": "2026-12-20T05:57:22.762Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -464,7 +440,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:58:05.171Z",
+      "fetchedAt": "2026-12-20T05:57:24.334Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -489,7 +465,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:58:07.669Z",
+      "fetchedAt": "2026-12-20T05:57:27.025Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -514,7 +490,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:58:10.385Z",
+      "fetchedAt": "2026-12-20T05:57:29.486Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -539,7 +515,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:58:12.003Z",
+      "fetchedAt": "2026-12-20T05:57:31.670Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -581,7 +557,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:58:14.633Z",
+      "fetchedAt": "2026-12-20T05:57:34.029Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -619,21 +595,13 @@
       "tags": [
         "official"
       ],
-      "ok": true,
-      "method": "http",
-      "fetchedAt": "2026-12-19T05:58:29.902Z",
-      "status": 200,
-      "signals": {
-        "mentions_29000": false,
-        "mentions_income_threshold": false,
-        "mentions_tb": false,
-        "mentions_biometric": false,
-        "mentions_ihs": false,
-        "fee_candidates": [],
-        "snippets": []
-      },
-      "error": null,
-      "textLength": 1806
+      "ok": false,
+      "method": null,
+      "fetchedAt": null,
+      "status": 403,
+      "signals": null,
+      "error": "HTTP 403",
+      "textLength": 0
     },
     {
       "id": "portal_nz",
@@ -645,7 +613,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:58:31.729Z",
+      "fetchedAt": "2026-12-20T05:57:49.449Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -669,21 +637,13 @@
       "tags": [
         "official"
       ],
-      "ok": true,
-      "method": "http",
-      "fetchedAt": "2026-12-19T05:58:33.762Z",
-      "status": 200,
-      "signals": {
-        "mentions_29000": false,
-        "mentions_income_threshold": false,
-        "mentions_tb": false,
-        "mentions_biometric": false,
-        "mentions_ihs": false,
-        "fee_candidates": [],
-        "snippets": []
-      },
-      "error": null,
-      "textLength": 1812
+      "ok": false,
+      "method": null,
+      "fetchedAt": null,
+      "status": 400,
+      "signals": null,
+      "error": "HTTP 400",
+      "textLength": 0
     },
     {
       "id": "portal_fr",
@@ -742,21 +702,13 @@
       "tags": [
         "official"
       ],
-      "ok": true,
-      "method": "http",
-      "fetchedAt": "2026-12-19T05:58:42.787Z",
-      "status": 200,
-      "signals": {
-        "mentions_29000": false,
-        "mentions_income_threshold": false,
-        "mentions_tb": false,
-        "mentions_biometric": false,
-        "mentions_ihs": false,
-        "fee_candidates": [],
-        "snippets": []
-      },
-      "error": null,
-      "textLength": 5164
+      "ok": false,
+      "method": null,
+      "fetchedAt": null,
+      "status": null,
+      "signals": null,
+      "error": "Navigation timeout of 45000 ms exceeded",
+      "textLength": 0
     },
     {
       "id": "portal_sg",
@@ -768,7 +720,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:58:43.975Z",
+      "fetchedAt": "2026-12-20T05:59:09.246Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -780,7 +732,7 @@
         "snippets": []
       },
       "error": null,
-      "textLength": 30130
+      "textLength": 30043
     },
     {
       "id": "portal_ae",
@@ -792,7 +744,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:58:47.702Z",
+      "fetchedAt": "2026-12-20T05:59:14.149Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -814,21 +766,13 @@
       "tags": [
         "official"
       ],
-      "ok": true,
-      "method": "http",
-      "fetchedAt": "2026-12-19T05:58:50.333Z",
-      "status": 200,
-      "signals": {
-        "mentions_29000": false,
-        "mentions_income_threshold": false,
-        "mentions_tb": false,
-        "mentions_biometric": false,
-        "mentions_ihs": false,
-        "fee_candidates": [],
-        "snippets": []
-      },
-      "error": null,
-      "textLength": 76
+      "ok": false,
+      "method": null,
+      "fetchedAt": null,
+      "status": null,
+      "signals": null,
+      "error": "net::ERR_TIMED_OUT at https://www.evisa.gov.tr/",
+      "textLength": 0
     },
     {
       "id": "portal_ie",
@@ -856,7 +800,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:58:54.353Z",
+      "fetchedAt": "2026-12-20T06:00:40.148Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -878,21 +822,13 @@
       "tags": [
         "official"
       ],
-      "ok": true,
-      "method": "http",
-      "fetchedAt": "2026-12-19T05:58:57.329Z",
-      "status": 200,
-      "signals": {
-        "mentions_29000": false,
-        "mentions_income_threshold": false,
-        "mentions_tb": false,
-        "mentions_biometric": false,
-        "mentions_ihs": false,
-        "fee_candidates": [],
-        "snippets": []
-      },
-      "error": null,
-      "textLength": 20063
+      "ok": false,
+      "method": null,
+      "fetchedAt": null,
+      "status": null,
+      "signals": null,
+      "error": "",
+      "textLength": 0
     },
     {
       "id": "portal_za",
@@ -904,7 +840,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:59:00.851Z",
+      "fetchedAt": "2026-12-20T06:00:44.649Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -930,7 +866,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:59:03.914Z",
+      "fetchedAt": "2026-12-20T06:00:47.016Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -954,7 +890,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:59:07.084Z",
+      "fetchedAt": "2026-12-20T06:00:48.413Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
@@ -981,7 +917,7 @@
       ],
       "ok": true,
       "method": "http",
-      "fetchedAt": "2026-12-19T05:59:08.797Z",
+      "fetchedAt": "2026-12-20T06:00:49.572Z",
       "status": 200,
       "signals": {
         "mentions_29000": false,
